@@ -5,7 +5,7 @@ import streamlit as st
 def page1():
     st.title("Page 1")
     st.write("This is page 1")
-    options = ["Option " + str(i) for i in range(1, 21)]
+    options = ["Option " + str(i) for i in range(1, 5)]
     st.selectbox("Page 1 selectbox", options)
 
 
